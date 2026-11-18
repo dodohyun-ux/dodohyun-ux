@@ -31,9 +31,9 @@
 ### 📂 Deep Learning Coursework (Fall 2026)
 | 주제 | 내용 |
 |---|---|
-| Linear Regression | 합성 데이터 생성, 미니배치 SGD를 from-scratch로 구현 → `nn.Linear` 간결 구현과 비교 |
-| Softmax Regression | Fashion-MNIST 10-class 분류, softmax · cross-entropy 직접 구현 |
-| Multilayer Perceptron | 은닉층 + ReLU로 비선형성 도입, 학습 곡선 비교 |
+| MLP from Scratch · Fashion-MNIST | `torch.nn` 없이 MLP · softmax · SGD 구현, 7개 실험으로 val acc **84.95% → 89.94%** |
+| PyTorch MLP · CIFAR-10 | 학습 파이프라인 구성(MNIST 98.01%), optimizer · 증강 비교와 오분류 분석 |
+| Dropout | 스크래치 dropout과 `nn.Dropout` 구현 비교 |
 
 ### 📊 GitHub Stats
 <p>
