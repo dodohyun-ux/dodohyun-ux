@@ -31,6 +31,7 @@
 ### 📂 Deep Learning Coursework (Fall 2026)
 | 기간 | 주제 | 내용 |
 |---|---|---|
+| 2026.10 – 2026.12 | [HISTOCK](https://github.com/dodohyun-ux/histock-ai) · 유사 시장 검색 (팀 프로젝트) | 고른 날짜와 비슷했던 과거 미국 시장을 찾아 그 뒤 20거래일의 결과를 보여 주는 서비스에서 **AI 파트와 배포**를 맡았습니다. CNN 대조학습과 통계 유사도를 섞어 검색하고, 장기 특징을 더해 CNN의 변동성 오차를 **0.3976 → 0.3766**으로 줄였습니다. 시연 영상은 저장소에서 볼 수 있습니다. |
 | 2026.11 | MLP from Scratch · Fashion-MNIST | `torch.nn` · `torch.optim` 없이 tensor 연산과 autograd만으로 MLP, softmax, cross-entropy, SGD를 구현. 은닉층 · 활성화 · lr · 초기화를 바꾼 7개 실험으로 val acc를 **84.95% → 89.94%**로 끌어올렸습니다. |
 | 2026.11 | Dropout | dropout 레이어를 직접 구현한 MLP와 `nn.Dropout`을 쓴 간결 구현을 비교하며, 일반화와 과적합 방지 원리를 정리했습니다. |
 | 2026.10 | PyTorch MLP · CIFAR-10 | `nn.Module` · DataLoader · TensorBoard · 체크포인트로 학습 파이프라인을 구성(MNIST 98.01%). CIFAR-10(57.68%)에서 optimizer · lr · 데이터 증강을 비교하고, 클래스별 정확도와 혼동 행렬로 MLP의 한계를 분석했습니다. |
